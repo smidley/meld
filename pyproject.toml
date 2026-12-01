@@ -3,7 +3,7 @@ name = "meld"
 version = "0.1.0"
 description = "Multi-AI coordination: N AI coding systems, one GitHub repo, one human."
 requires-python = ">=3.12"
-dependencies = ["click>=8.1"]
+dependencies = ["click>=8.5.1"]
 
 [project.scripts]
 meld = "meld.cli:main"
